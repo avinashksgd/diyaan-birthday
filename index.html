@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Diyaan's 5th Grand Prix! - Racing Birthday Invitation</title>
+    <title>Diyaan's 5th Birthday Celebration - Invitation</title>
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
-    <!-- Google Fonts: Fredoka, Russo One & Quicksand -->
+    <!-- Google Fonts: Fredoka & Quicksand -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@600;700&family=Russo+One&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet">
     <!-- Font Awesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
@@ -17,63 +17,29 @@
         /* Typography Settings */
         body {
             font-family: 'Quicksand', sans-serif;
-            background: radial-gradient(circle at top, #1e293b 0%, #0f172a 55%, #090d16 100%);
+            background: radial-gradient(circle at top, #312e81 0%, #1e1b4b 55%, #0f172a 100%);
             overflow-x: hidden;
             user-select: none;
             -webkit-tap-highlight-color: transparent;
-        }
-        .font-racing {
-            font-family: 'Russo One', sans-serif;
-            letter-spacing: 0.03em;
         }
         h1, h2, h3, .font-display {
             font-family: 'Fredoka', sans-serif;
         }
 
-        /* Subtle Asphalt & Track Grid Background */
-        .asphalt-bg {
+        /* Subtle Celebration Sparkle Backdrop */
+        .celebration-bg {
             position: fixed;
             inset: 0;
             pointer-events: none;
             z-index: 0;
             background-image: 
-                radial-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 0),
-                radial-gradient(rgba(250, 204, 21, 0.05) 1px, transparent 0);
-            background-size: 32px 32px;
-            background-position: 0 0, 16px 16px;
+                radial-gradient(rgba(255, 255, 255, 0.08) 1.5px, transparent 0),
+                radial-gradient(rgba(251, 191, 36, 0.08) 1.5px, transparent 0);
+            background-size: 36px 36px;
+            background-position: 0 0, 18px 18px;
         }
 
-        /* Checkered Flag Ribbon Pattern */
-        .checkered-strip {
-            background-color: #ffffff;
-            background-image: 
-                linear-gradient(45deg, #111827 25%, transparent 25%), 
-                linear-gradient(-45deg, #111827 25%, transparent 25%), 
-                linear-gradient(45deg, transparent 75%, #111827 75%), 
-                linear-gradient(-45deg, transparent 75%, #111827 75%);
-            background-size: 16px 16px;
-            background-position: 0 0, 0 8px, 8px -8px, -8px 0px;
-        }
-
-        /* Racing Animations */
-        @keyframes driveCar {
-            0% { transform: translateX(-140px); }
-            45% { transform: translateX(0px) rotate(-1deg); }
-            55% { transform: translateX(4px) rotate(1deg); }
-            100% { transform: translateX(260px); }
-        }
-        @keyframes wheelSpin {
-            from { transform: rotate(0deg); }
-            to { transform: rotate(360deg); }
-        }
-        @keyframes carBounce {
-            0%, 100% { transform: translateY(0px); }
-            50% { transform: translateY(-2.5px); }
-        }
-        @keyframes dashMove {
-            from { background-position: 0 0; }
-            to { background-position: -48px 0; }
-        }
+        /* Gentle Balloon & Sparkle Animations */
         @keyframes floatSlow {
             0%, 100% { transform: translateY(0px) rotate(-4deg); }
             50% { transform: translateY(-12px) rotate(4deg); }
@@ -82,24 +48,14 @@
             0%, 100% { transform: translateY(0px) rotate(4deg); }
             50% { transform: translateY(-15px) rotate(-4deg); }
         }
-        @keyframes flagWave {
-            0%, 100% { transform: rotate(-8deg) scale(1); }
-            50% { transform: rotate(10deg) scale(1.06); }
+        @keyframes gentlePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.04); }
         }
 
-        .animate-drive { animation: driveCar 4.2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite; }
-        .animate-car-idle { animation: carBounce 0.35s ease-in-out infinite; }
         .animate-float-slow { animation: floatSlow 4.2s ease-in-out infinite; }
         .animate-float-fast { animation: floatFast 3.4s ease-in-out infinite; }
-        .animate-flag { animation: flagWave 2.2s ease-in-out infinite; }
-
-        /* Animated Road Dash Line */
-        .road-dashes {
-            background-image: linear-gradient(to right, #facc15 55%, transparent 55%);
-            background-size: 24px 3px;
-            background-repeat: repeat-x;
-            animation: dashMove 0.6s linear infinite;
-        }
+        .animate-pulse-soft { animation: gentlePulse 3s ease-in-out infinite; }
 
         /* 3D Page Flip / Card Deck Transitions */
         .book-viewport {
@@ -135,7 +91,7 @@
         /* Custom Scrollbar for inner card content */
         .card-scroll::-webkit-scrollbar { width: 4px; }
         .card-scroll::-webkit-scrollbar-track { background: rgba(0, 0, 0, 0.04); border-radius: 9999px; }
-        .card-scroll::-webkit-scrollbar-thumb { background: rgba(239, 68, 68, 0.45); border-radius: 9999px; }
+        .card-scroll::-webkit-scrollbar-thumb { background: rgba(99, 102, 241, 0.4); border-radius: 9999px; }
 
         /* Strict 9:16 Story / Vertical Mobile Viewport Framing */
         .story-shell {
@@ -157,38 +113,38 @@
 </head>
 <body class="h-[100dvh] w-screen overflow-hidden flex items-center justify-center p-0 sm:p-4 text-slate-800 relative">
 
-    <!-- Asphalt Background Texture -->
-    <div class="asphalt-bg"></div>
+    <!-- Subtle Sparkle Texture -->
+    <div class="celebration-bg"></div>
 
-    <!-- Decorative Background Racing Icons (Visible on Desktop around 9:16 Frame) -->
-    <div class="hidden sm:block fixed top-8 left-10 text-red-500/15 text-7xl pointer-events-none animate-flag">
-        <i class="fa-solid fa-flag-checkered"></i>
+    <!-- Decorative Background Icons (Visible on Desktop around 9:16 Frame) -->
+    <div class="hidden sm:block fixed top-8 left-10 text-amber-300/15 text-7xl pointer-events-none animate-float-slow">
+        <i class="fa-solid fa-cake-candles"></i>
     </div>
-    <div class="hidden sm:block fixed bottom-8 right-10 text-amber-400/15 text-7xl pointer-events-none animate-float-slow">
-        <i class="fa-solid fa-trophy"></i>
+    <div class="hidden sm:block fixed bottom-8 right-10 text-indigo-300/15 text-7xl pointer-events-none animate-float-fast">
+        <i class="fa-solid fa-gift"></i>
     </div>
 
     <!-- 9:16 Vertical Mobile / Story Stage Container -->
-    <div class="story-shell flex flex-col justify-between px-3 py-2.5 sm:px-3.5 sm:py-3.5 sm:rounded-[2.4rem] sm:bg-slate-950/75 sm:border sm:border-white/15 sm:shadow-[0_30px_80px_rgba(0,0,0,0.85)] sm:backdrop-blur-md z-20 relative">
+    <div class="story-shell flex flex-col justify-between px-3 py-2.5 sm:px-3.5 sm:py-3.5 sm:rounded-[2.4rem] sm:bg-indigo-950/75 sm:border sm:border-white/15 sm:shadow-[0_30px_80px_rgba(0,0,0,0.85)] sm:backdrop-blur-md z-20 relative">
 
-        <!-- Top Utility Bar (Lap Indicator & Customize Gear) -->
+        <!-- Top Utility Bar (Page Indicator & Customize Gear) -->
         <header class="w-full flex items-center justify-between mb-2 shrink-0 z-30">
-            <!-- Lap Dots Indicator -->
-            <div class="flex items-center gap-1.5 bg-slate-900/90 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/15 shadow-md">
-                <span class="text-[10px] font-racing text-amber-400 tracking-wider uppercase mr-0.5">LAP</span>
-                <button onclick="goToPage(0)" id="dot-0" aria-label="Lap 1" class="w-2.5 h-2.5 rounded-full bg-red-500 transition-all duration-300 scale-125 ring-2 ring-amber-300"></button>
-                <button onclick="goToPage(1)" id="dot-1" aria-label="Lap 2" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
-                <button onclick="goToPage(2)" id="dot-2" aria-label="Lap 3" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
-                <button onclick="goToPage(3)" id="dot-3" aria-label="Lap 4" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
+            <!-- Page Dots Indicator -->
+            <div class="flex items-center gap-1.5 bg-slate-900/80 backdrop-blur-md px-3 py-1.5 rounded-full border border-white/15 shadow-md">
+                <span class="text-[10px] font-display font-semibold text-amber-300 tracking-wider uppercase mr-0.5">PAGE</span>
+                <button onclick="goToPage(0)" id="dot-0" aria-label="Page 1" class="w-2.5 h-2.5 rounded-full bg-amber-400 transition-all duration-300 scale-125 ring-2 ring-white/50"></button>
+                <button onclick="goToPage(1)" id="dot-1" aria-label="Page 2" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
+                <button onclick="goToPage(2)" id="dot-2" aria-label="Page 3" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
+                <button onclick="goToPage(3)" id="dot-3" aria-label="Page 4" class="w-2 h-2 rounded-full bg-white/35 hover:bg-white/70 transition-all duration-300"></button>
             </div>
 
             <!-- Confetti Trigger & Edit Details Gear -->
             <div class="flex items-center gap-1.5">
-                <button onclick="fireConfetti()" title="Wave Checkered Flag & Confetti!" class="w-8 h-8 rounded-full bg-slate-900/90 hover:bg-slate-800 backdrop-blur-md border border-white/15 text-amber-400 flex items-center justify-center transition btn-bounce shadow-md">
-                    <i class="fa-solid fa-flag-checkered text-xs"></i>
+                <button onclick="fireConfetti()" title="Celebrate with Confetti!" class="w-8 h-8 rounded-full bg-slate-900/80 hover:bg-slate-800 backdrop-blur-md border border-white/15 text-amber-300 flex items-center justify-center transition btn-bounce shadow-md">
+                    <i class="fa-solid fa-wand-magic-sparkles text-xs"></i>
                 </button>
-                <button onclick="openEditModal()" title="Customize Race Details" class="px-2.5 h-8 rounded-full bg-slate-900/90 hover:bg-slate-800 backdrop-blur-md border border-white/15 text-white text-[11px] font-bold flex items-center gap-1.5 transition btn-bounce shadow-md">
-                    <i class="fa-solid fa-gear text-red-400"></i>
+                <button onclick="openEditModal()" title="Customize Party Details" class="px-2.5 h-8 rounded-full bg-slate-900/80 hover:bg-slate-800 backdrop-blur-md border border-white/15 text-white text-[11px] font-bold flex items-center gap-1.5 transition btn-bounce shadow-md">
+                    <i class="fa-solid fa-gear text-indigo-300"></i>
                     <span>Edit Details</span>
                 </button>
             </div>
@@ -198,215 +154,176 @@
         <main id="card-deck" class="book-viewport relative w-full flex-1 min-h-0 z-20">
 
             <!-- =========================================================
-                 PAGE 1: STARTING GRID (COVER PAGE)
+                 PAGE 1: COVER PAGE
             ========================================================== -->
-            <section id="page-0" class="page-card page-active rounded-[1.85rem] bg-gradient-to-b from-red-600 via-red-700 to-slate-900 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)]">
-                <div class="w-full h-full rounded-[1.55rem] bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 border-2 border-amber-400/50 flex flex-col justify-between relative overflow-hidden text-center">
+            <section id="page-0" class="page-card page-active rounded-[1.85rem] bg-gradient-to-b from-indigo-500 via-purple-600 to-rose-500 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.75)]">
+                <div class="w-full h-full rounded-[1.55rem] bg-gradient-to-b from-indigo-950 via-slate-900 to-indigo-950 border-2 border-amber-300/40 flex flex-col justify-between relative overflow-hidden text-center">
                     
-                    <!-- Top Checkered Strip -->
-                    <div class="h-3 w-full checkered-strip opacity-90 shrink-0"></div>
-
-                    <!-- Floating Racing Balloons -->
+                    <!-- Floating Classic Party Balloons -->
                     <div class="absolute top-5 left-3 animate-float-slow pointer-events-none z-10">
-                        <svg width="36" height="56" viewBox="0 0 50 75" fill="none">
-                            <ellipse cx="25" cy="24" rx="19" ry="22" fill="#EF4444"/>
-                            <ellipse cx="18" cy="16" rx="5" ry="8" transform="rotate(-20 18 16)" fill="#FCA5A5" opacity="0.65"/>
-                            <polygon points="25,46 21,51 29,51" fill="#EF4444"/>
-                            <path d="M25 51 Q20 61 27 72" stroke="#FACC15" stroke-width="2" fill="none"/>
+                        <svg width="38" height="58" viewBox="0 0 50 75" fill="none">
+                            <ellipse cx="25" cy="24" rx="19" ry="22" fill="#F43F5E"/>
+                            <ellipse cx="18" cy="16" rx="5" ry="8" transform="rotate(-20 18 16)" fill="#FDA4AF" opacity="0.65"/>
+                            <polygon points="25,46 21,51 29,51" fill="#F43F5E"/>
+                            <path d="M25 51 Q20 61 27 72" stroke="#FDE68A" stroke-width="2" fill="none"/>
                         </svg>
                     </div>
                     <div class="absolute top-6 right-3 animate-float-fast pointer-events-none z-10">
-                        <svg width="34" height="54" viewBox="0 0 50 75" fill="none">
-                            <ellipse cx="25" cy="24" rx="18" ry="21" fill="#0EA5E9"/>
+                        <svg width="36" height="56" viewBox="0 0 50 75" fill="none">
+                            <ellipse cx="25" cy="24" rx="18" ry="21" fill="#38BDF8"/>
                             <ellipse cx="18" cy="16" rx="5" ry="8" transform="rotate(-20 18 16)" fill="#BAE6FD" opacity="0.65"/>
-                            <polygon points="25,45 21,50 29,50" fill="#0EA5E9"/>
-                            <path d="M25 50 Q30 60 23 72" stroke="#FACC15" stroke-width="2" fill="none"/>
+                            <polygon points="25,45 21,50 29,50" fill="#38BDF8"/>
+                            <path d="M25 50 Q30 60 23 72" stroke="#FDE68A" stroke-width="2" fill="none"/>
+                        </svg>
+                    </div>
+
+                    <!-- Festive Bunting Garland SVG -->
+                    <div class="w-full shrink-0 opacity-90">
+                        <svg class="w-full h-7" viewBox="0 0 360 32" preserveAspectRatio="none">
+                            <path d="M0,2 Q180,18 360,2" stroke="#FDE68A" stroke-width="1.5" fill="none"/>
+                            <polygon points="25,5 45,7 34,24" fill="#F43F5E"/>
+                            <polygon points="65,8 85,10 74,27" fill="#FBBF24"/>
+                            <polygon points="105,11 125,12 114,29" fill="#38BDF8"/>
+                            <polygon points="145,12 165,13 154,30" fill="#A855F7"/>
+                            <polygon points="195,13 215,12 206,30" fill="#34D399"/>
+                            <polygon points="235,12 255,11 246,29" fill="#F43F5E"/>
+                            <polygon points="275,10 295,8 286,27" fill="#FBBF24"/>
+                            <polygon points="315,7 335,5 326,24" fill="#38BDF8"/>
                         </svg>
                     </div>
 
                     <!-- Main Cover Content -->
-                    <div class="px-4 py-3 flex-1 min-h-0 flex flex-col justify-between relative z-10">
-                        <!-- Grand Prix Header Badge -->
-                        <div class="pt-0.5">
-                            <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-400/15 border border-amber-400/50 text-amber-300 font-racing text-[10px] sm:text-[11px] uppercase tracking-widest">
-                                <i class="fa-solid fa-gauge-high text-red-400"></i>
-                                <span id="display-child-upper">DIYAAN'S</span> 5TH GRAND PRIX
-                                <i class="fa-solid fa-flag-checkered text-white"></i>
+                    <div class="px-5 py-3 flex-1 min-h-0 flex flex-col justify-between relative z-10">
+                        <!-- Top Invitation Pill -->
+                        <div>
+                            <span class="inline-flex items-center gap-1.5 px-3.5 py-1 rounded-full bg-white/10 border border-amber-300/40 text-amber-200 font-display text-xs tracking-wide">
+                                <i class="fa-solid fa-sparkles text-amber-300"></i>
+                                You're Cordially Invited!
+                                <i class="fa-solid fa-sparkles text-amber-300"></i>
                             </span>
                         </div>
 
-                        <!-- Center Race Car #5 Shield & Animated Speedster -->
+                        <!-- Center Milestone Number 5 Crest -->
                         <div class="my-auto flex flex-col items-center">
-                            <!-- Racing Number 5 Badge -->
-                            <div class="relative w-32 h-32 flex items-center justify-center mb-1.5">
-                                <div class="absolute inset-1 rounded-full bg-gradient-to-tr from-red-600 via-amber-400 to-sky-500 opacity-35 blur-lg animate-pulse"></div>
-                                <div class="w-28 h-28 rounded-full bg-gradient-to-br from-red-500 via-red-600 to-rose-700 p-1.5 shadow-[0_0_25px_rgba(239,68,68,0.55)] flex items-center justify-center relative border-2 border-amber-300">
-                                    <div class="w-full h-full rounded-full bg-slate-900 flex flex-col items-center justify-center border-2 border-dashed border-amber-400/80">
-                                        <span class="text-[9px] font-racing uppercase tracking-widest text-amber-300 -mb-1">CAR NO.</span>
-                                        <span class="font-racing text-5xl text-white drop-shadow-[0_3px_0_#ef4444]">5</span>
+                            <div class="relative w-36 h-36 flex items-center justify-center mb-3 animate-pulse-soft">
+                                <div class="absolute inset-1 rounded-full bg-gradient-to-tr from-amber-400 via-rose-500 to-indigo-500 opacity-35 blur-xl"></div>
+                                <div class="w-32 h-32 rounded-full bg-gradient-to-br from-amber-300 via-amber-400 to-orange-500 p-1.5 shadow-[0_0_30px_rgba(251,191,36,0.45)] flex items-center justify-center relative">
+                                    <div class="w-full h-full rounded-full bg-indigo-950 flex flex-col items-center justify-center border-2 border-dashed border-amber-300/70">
+                                        <span class="text-[10px] font-display uppercase tracking-widest text-amber-300 -mb-1">TURNING</span>
+                                        <span class="font-display text-6xl font-bold text-white drop-shadow-[0_3px_0_#f59e0b]">5</span>
                                     </div>
-                                    <!-- Trophy Badge -->
-                                    <div class="absolute -top-1.5 -right-1.5 w-10 h-10 rounded-full bg-gradient-to-br from-amber-300 to-amber-500 border-2 border-slate-900 shadow-lg flex items-center justify-center text-slate-900">
-                                        <i class="fa-solid fa-trophy text-base"></i>
+                                    <!-- Cake Badge -->
+                                    <div class="absolute -top-1.5 -right-1.5 w-10 h-10 rounded-full bg-gradient-to-br from-rose-400 to-rose-600 border-2 border-indigo-950 shadow-lg flex items-center justify-center text-white">
+                                        <i class="fa-solid fa-cake-candles text-base"></i>
                                     </div>
-                                    <!-- Speed Badge -->
-                                    <div class="absolute -bottom-1.5 -left-1.5 w-9 h-9 rounded-full bg-gradient-to-br from-sky-400 to-blue-600 border-2 border-slate-900 shadow-lg flex items-center justify-center text-white">
-                                        <i class="fa-solid fa-bolt text-sm"></i>
+                                    <!-- Gift Badge -->
+                                    <div class="absolute -bottom-1.5 -left-1.5 w-9 h-9 rounded-full bg-gradient-to-br from-sky-400 to-indigo-500 border-2 border-indigo-950 shadow-lg flex items-center justify-center text-white">
+                                        <i class="fa-solid fa-gift text-sm"></i>
                                     </div>
                                 </div>
                             </div>
 
-                            <p class="text-sky-400 font-racing tracking-widest uppercase text-[11px]">Rev Your Engines!</p>
-                            <h1 class="font-display text-4xl font-bold text-white tracking-tight mt-0.5 leading-none">
-                                <span id="display-child-name" class="text-amber-400">Diyaan</span> Turns 5!
+                            <p class="text-indigo-200 font-display tracking-wider uppercase text-xs">Join us to celebrate</p>
+                            <h1 class="font-display text-4xl font-bold text-white tracking-tight mt-1 leading-tight">
+                                <span id="display-child-name" class="text-amber-300">Diyaan's</span><br>5th Birthday!
                             </h1>
-                            <p class="text-slate-300 text-xs mt-1.5 max-w-[260px] font-semibold leading-snug">
-                                Join our Pit Crew for high-speed fun, games, cake & celebration!
+                            <p class="text-slate-300 text-xs mt-2.5 max-w-[260px] font-semibold leading-relaxed">
+                                An evening filled with laughter, games, delicious food, and sweet birthday memories!
                             </p>
-
-                            <!-- Animated Racing Track & Custom SVG Speedster Car -->
-                            <div class="w-full mt-3 pt-1.5 pb-1 bg-slate-800/90 rounded-2xl border border-slate-700 relative overflow-hidden">
-                                <!-- Moving Race Car SVG -->
-                                <div class="animate-drive inline-block">
-                                    <div class="animate-car-idle">
-                                        <svg width="120" height="48" viewBox="0 0 160 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                            <!-- Speed Wind Lines -->
-                                            <line x1="2" y1="24" x2="22" y2="24" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
-                                            <line x1="8" y1="34" x2="26" y2="34" stroke="#FACC15" stroke-width="2.5" stroke-linecap="round"/>
-                                            <!-- Rear Spoiler -->
-                                            <path d="M26 24 L20 12 L34 12 L36 24 Z" fill="#1E293B"/>
-                                            <rect x="16" y="10" width="22" height="4" rx="2" fill="#FACC15"/>
-                                            <!-- Car Body -->
-                                            <path d="M26 42 L28 26 C32 22 48 21 56 21 L72 11 C86 10 104 12 114 22 L142 26 C149 27 153 32 153 38 L153 42 Z" fill="#EF4444"/>
-                                            <!-- Racing Stripe -->
-                                            <path d="M28 33 L152 33 L152 37 L28 37 Z" fill="#FACC15"/>
-                                            <!-- Cockpit Windshield -->
-                                            <path d="M74 14 C85 13 99 15 107 22 L66 22 Z" fill="#38BDF8"/>
-                                            <!-- Driver Helmet -->
-                                            <circle cx="85" cy="18" r="5" fill="#FFFFFF"/>
-                                            <path d="M86 16 L90 17 L89 20 L85 19 Z" fill="#0F172A"/>
-                                            <!-- Number 5 Circle on Door -->
-                                            <circle cx="82" cy="31" r="8" fill="#FFFFFF"/>
-                                            <text x="82" y="34.5" text-anchor="middle" fill="#0F172A" font-family="Russo One, sans-serif" font-size="10" font-weight="bold">5</text>
-                                            <!-- Headlight -->
-                                            <ellipse cx="149" cy="31" rx="3" ry="4" fill="#FEF08A"/>
-                                            <!-- Front & Rear Wheels -->
-                                            <g>
-                                                <circle cx="48" cy="44" r="12" fill="#0F172A" stroke="#334155" stroke-width="2"/>
-                                                <circle cx="48" cy="44" r="6" fill="#CBD5E1"/>
-                                                <circle cx="48" cy="44" r="2.5" fill="#EF4444"/>
-                                            </g>
-                                            <g>
-                                                <circle cx="126" cy="44" r="12" fill="#0F172A" stroke="#334155" stroke-width="2"/>
-                                                <circle cx="126" cy="44" r="6" fill="#CBD5E1"/>
-                                                <circle cx="126" cy="44" r="2.5" fill="#EF4444"/>
-                                            </g>
-                                        </svg>
-                                    </div>
-                                </div>
-                                <!-- Asphalt Track Line -->
-                                <div class="h-1.5 w-full road-dashes opacity-85"></div>
-                            </div>
                         </div>
 
-                        <!-- Start Your Engines CTA -->
+                        <!-- Open Invitation CTA -->
                         <div class="pt-1">
-                            <button onclick="nextPage(); fireConfetti();" class="w-full py-3 px-5 rounded-2xl bg-gradient-to-r from-amber-400 via-yellow-400 to-orange-500 hover:from-amber-300 hover:to-orange-400 text-slate-950 font-racing text-sm sm:text-base tracking-wide shadow-[0_8px_20px_rgba(250,204,21,0.4)] flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5 btn-bounce">
-                                <i class="fa-solid fa-key text-red-600"></i>
-                                <span>START YOUR ENGINES</span>
-                                <i class="fa-solid fa-angles-right"></i>
+                            <button onclick="nextPage(); fireConfetti();" class="w-full py-3.5 px-5 rounded-2xl bg-gradient-to-r from-amber-300 via-amber-400 to-orange-400 hover:from-amber-200 hover:to-orange-300 text-slate-950 font-display font-bold text-base tracking-wide shadow-[0_8px_22px_rgba(251,191,36,0.38)] flex items-center justify-center gap-2 transition transform hover:-translate-y-0.5 btn-bounce">
+                                <i class="fa-solid fa-envelope-open-text text-rose-600"></i>
+                                <span>Open Invitation</span>
+                                <i class="fa-solid fa-arrow-right"></i>
                             </button>
-                            <p class="text-[10px] text-slate-400 mt-1.5 font-semibold">
-                                <i class="fa-solid fa-hand-pointer text-amber-400 mr-1"></i> Tap button or swipe left to enter pit lane
+                            <p class="text-[10px] text-indigo-200/80 mt-2 font-semibold">
+                                <i class="fa-solid fa-hand-pointer text-amber-300 mr-1"></i> Tap button or swipe left to flip pages
                             </p>
                         </div>
                     </div>
-
-                    <!-- Bottom Checkered Strip -->
-                    <div class="h-3 w-full checkered-strip opacity-90 shrink-0"></div>
                 </div>
             </section>
 
             <!-- =========================================================
-                 PAGE 2: RACE DAY DETAILS & COUNTDOWN (PIT STOP INFO)
+                 PAGE 2: WHEN & WHERE (EVENT DETAILS & COUNTDOWN)
             ========================================================== -->
-            <section id="page-1" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-sky-500 via-blue-600 to-slate-900 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)]">
+            <section id="page-1" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-sky-400 via-indigo-500 to-purple-600 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.75)]">
                 <div class="w-full h-full rounded-[1.55rem] bg-white flex flex-col justify-between relative overflow-hidden">
                     
-                    <!-- Top Checkered Accent -->
-                    <div class="h-2.5 w-full checkered-strip shrink-0"></div>
-
                     <div class="flex-1 min-h-0 flex flex-col justify-between p-4 sm:p-5 overflow-hidden">
                         <!-- Header -->
-                        <div class="flex items-center justify-between border-b-2 border-dashed border-slate-200 pb-2 shrink-0">
+                        <div class="flex items-center justify-between border-b-2 border-dashed border-slate-200 pb-2.5 shrink-0">
                             <div>
-                                <span class="text-[10px] font-racing uppercase tracking-wider text-red-600 bg-red-100 px-2.5 py-0.5 rounded-full">
-                                    <i class="fa-solid fa-flag-checkered mr-1"></i> Pole Position Info
+                                <span class="text-[10px] font-display font-bold uppercase tracking-wider text-indigo-600 bg-indigo-50 px-2.5 py-0.5 rounded-full">
+                                    <i class="fa-solid fa-calendar-check mr-1"></i> Save The Date
                                 </span>
-                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">Race Day Details</h2>
+                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">When & Where</h2>
                             </div>
-                            <div class="w-10 h-10 rounded-2xl bg-red-600 text-amber-300 flex items-center justify-center text-xl shadow-md rotate-3">
-                                <i class="fa-solid fa-gauge-high"></i>
+                            <div class="w-10 h-10 rounded-2xl bg-indigo-600 text-amber-300 flex items-center justify-center text-xl shadow-md rotate-3">
+                                <i class="fa-solid fa-cake-candles"></i>
                             </div>
                         </div>
 
                         <!-- Scrollable Info Cards -->
                         <div class="my-auto space-y-2.5 py-1.5 overflow-y-auto card-scroll">
                             <!-- Date Card -->
-                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-red-50 border-2 border-red-200/80">
-                                <div class="w-10 h-10 rounded-xl bg-red-600 text-white flex items-center justify-center text-lg shrink-0 shadow-sm">
+                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-rose-50 border border-rose-200/80">
+                                <div class="w-10 h-10 rounded-xl bg-rose-500 text-white flex items-center justify-center text-lg shrink-0 shadow-sm">
                                     <i class="fa-solid fa-calendar-day"></i>
                                 </div>
                                 <div>
-                                    <p class="text-[10px] font-racing uppercase tracking-wider text-red-600">Grand Prix Date</p>
+                                    <p class="text-[10px] font-display font-bold uppercase tracking-wider text-rose-600">Date</p>
                                     <p id="display-date" class="font-display text-base font-bold text-slate-900 leading-tight">Saturday, 13th Feb 2027</p>
                                 </div>
                             </div>
 
                             <!-- Time Card -->
-                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-amber-50 border-2 border-amber-200/80">
-                                <div class="w-10 h-10 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-lg shrink-0 shadow-sm">
-                                    <i class="fa-solid fa-stopwatch"></i>
+                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-amber-50 border border-amber-200/80">
+                                <div class="w-10 h-10 rounded-xl bg-amber-500 text-white flex items-center justify-center text-lg shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-clock"></i>
                                 </div>
                                 <div>
-                                    <p class="text-[10px] font-racing uppercase tracking-wider text-amber-700">Green Flag (Time)</p>
+                                    <p class="text-[10px] font-display font-bold uppercase tracking-wider text-amber-700">Time</p>
                                     <p id="display-time" class="font-display text-base font-bold text-slate-900 leading-tight">7:00 PM Onwards</p>
                                 </div>
                             </div>
 
                             <!-- Venue Card -->
-                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-sky-50 border-2 border-sky-200/80">
+                            <div class="flex items-center gap-3 p-3 rounded-2xl bg-sky-50 border border-sky-200/80">
                                 <div class="w-10 h-10 rounded-xl bg-sky-600 text-white flex items-center justify-center text-lg shrink-0 shadow-sm">
                                     <i class="fa-solid fa-location-dot"></i>
                                 </div>
                                 <div class="flex-1 min-w-0">
-                                    <p class="text-[10px] font-racing uppercase tracking-wider text-sky-700">Race Circuit (Venue)</p>
+                                    <p class="text-[10px] font-display font-bold uppercase tracking-wider text-sky-700">Venue</p>
                                     <p id="display-venue" class="font-display text-base font-bold text-slate-900 leading-tight">Abis Nivas</p>
                                     <p id="display-address" class="text-xs text-slate-700 font-bold">Kudlu, Kasaragod</p>
                                 </div>
                             </div>
 
-                            <!-- Live Countdown Tachometer Box -->
-                            <div class="rounded-2xl bg-slate-900 p-3 text-white text-center shadow-inner border border-slate-700">
-                                <p class="text-[10px] font-racing uppercase tracking-widest text-amber-400 mb-1.5">
-                                    <i class="fa-solid fa-traffic-light text-red-500 mr-1"></i> Lights Out Countdown
+                            <!-- Live Countdown Box -->
+                            <div class="rounded-2xl bg-indigo-950 p-3 text-white text-center shadow-inner border border-indigo-800">
+                                <p class="text-[10px] font-display font-bold uppercase tracking-widest text-amber-300 mb-1.5">
+                                    <i class="fa-solid fa-hourglass-half text-rose-400 mr-1"></i> Countdown to Celebration
                                 </p>
                                 <div class="grid grid-cols-4 gap-1.5">
-                                    <div class="bg-slate-800 border border-slate-700 rounded-xl py-1.5 px-1">
-                                        <span id="cd-days" class="font-racing text-lg block text-white leading-tight">61</span>
-                                        <span class="text-[9px] uppercase text-sky-400 font-bold">Days</span>
+                                    <div class="bg-indigo-900/90 border border-indigo-700/80 rounded-xl py-1.5 px-1">
+                                        <span id="cd-days" class="font-display font-bold text-lg block text-white leading-tight">61</span>
+                                        <span class="text-[9px] uppercase text-indigo-300 font-bold">Days</span>
                                     </div>
-                                    <div class="bg-slate-800 border border-slate-700 rounded-xl py-1.5 px-1">
-                                        <span id="cd-hours" class="font-racing text-lg block text-white leading-tight">17</span>
-                                        <span class="text-[9px] uppercase text-sky-400 font-bold">Hours</span>
+                                    <div class="bg-indigo-900/90 border border-indigo-700/80 rounded-xl py-1.5 px-1">
+                                        <span id="cd-hours" class="font-display font-bold text-lg block text-white leading-tight">17</span>
+                                        <span class="text-[9px] uppercase text-indigo-300 font-bold">Hours</span>
                                     </div>
-                                    <div class="bg-slate-800 border border-slate-700 rounded-xl py-1.5 px-1">
-                                        <span id="cd-mins" class="font-racing text-lg block text-white leading-tight">50</span>
-                                        <span class="text-[9px] uppercase text-sky-400 font-bold">Mins</span>
+                                    <div class="bg-indigo-900/90 border border-indigo-700/80 rounded-xl py-1.5 px-1">
+                                        <span id="cd-mins" class="font-display font-bold text-lg block text-white leading-tight">50</span>
+                                        <span class="text-[9px] uppercase text-indigo-300 font-bold">Mins</span>
                                     </div>
-                                    <div class="bg-slate-800 border border-slate-700 rounded-xl py-1.5 px-1">
-                                        <span id="cd-secs" class="font-racing text-lg block text-amber-400 leading-tight">00</span>
-                                        <span class="text-[9px] uppercase text-sky-400 font-bold">Secs</span>
+                                    <div class="bg-indigo-900/90 border border-indigo-700/80 rounded-xl py-1.5 px-1">
+                                        <span id="cd-secs" class="font-display font-bold text-lg block text-amber-300 leading-tight">00</span>
+                                        <span class="text-[9px] uppercase text-indigo-300 font-bold">Secs</span>
                                     </div>
                                 </div>
                             </div>
@@ -415,10 +332,10 @@
                         <!-- Navigation Footer -->
                         <div class="flex items-center gap-2.5 pt-1.5 shrink-0">
                             <button onclick="prevPage()" class="py-2.5 px-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center gap-1.5 transition btn-bounce">
-                                <i class="fa-solid fa-arrow-left"></i> Grid
+                                <i class="fa-solid fa-arrow-left"></i> Cover
                             </button>
-                            <button onclick="nextPage()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-racing text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
-                                <span>RACE SCHEDULE</span>
+                            <button onclick="nextPage()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-display font-bold text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
+                                <span>Party Highlights</span>
                                 <i class="fa-solid fa-arrow-right"></i>
                             </button>
                         </div>
@@ -427,75 +344,86 @@
             </section>
 
             <!-- =========================================================
-                 PAGE 3: RACE SCHEDULE / LAP HIGHLIGHTS
+                 PAGE 3: PARTY HIGHLIGHTS & SCHEDULE
             ========================================================== -->
-            <section id="page-2" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-amber-400 via-orange-500 to-red-600 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)]">
+            <section id="page-2" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-amber-400 via-rose-500 to-purple-600 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.75)]">
                 <div class="w-full h-full rounded-[1.55rem] bg-white flex flex-col justify-between relative overflow-hidden">
                     
-                    <!-- Top Checkered Accent -->
-                    <div class="h-2.5 w-full checkered-strip shrink-0"></div>
-
                     <div class="flex-1 min-h-0 flex flex-col justify-between p-4 sm:p-5 overflow-hidden">
                         <!-- Header -->
-                        <div class="flex items-center justify-between border-b-2 border-dashed border-amber-200 pb-2 shrink-0">
+                        <div class="flex items-center justify-between border-b-2 border-dashed border-amber-200 pb-2.5 shrink-0">
                             <div>
-                                <span class="text-[10px] font-racing uppercase tracking-wider text-amber-700 bg-amber-100 px-2.5 py-0.5 rounded-full">
-                                    <i class="fa-solid fa-road mr-1"></i> Track Itinerary
+                                <span class="text-[10px] font-display font-bold uppercase tracking-wider text-rose-600 bg-rose-50 px-2.5 py-0.5 rounded-full">
+                                    <i class="fa-solid fa-star mr-1"></i> Celebration Plan
                                 </span>
-                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">Lap Highlights</h2>
+                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">Party Highlights</h2>
                             </div>
                             <div class="w-10 h-10 rounded-2xl bg-amber-400 text-slate-900 flex items-center justify-center text-xl shadow-md -rotate-6">
-                                <i class="fa-solid fa-trophy"></i>
+                                <i class="fa-solid fa-gift"></i>
                             </div>
                         </div>
 
-                        <!-- 2x2 Lap Highlights Grid -->
-                        <div class="my-auto grid grid-cols-2 gap-2.5 py-1.5 overflow-y-auto card-scroll">
-                            <!-- Lap 1 -->
-                            <div class="p-3 rounded-2xl bg-gradient-to-br from-sky-50 to-blue-50 border-2 border-sky-200/80 flex flex-col items-center text-center">
-                                <div class="w-9 h-9 rounded-xl bg-sky-600 text-white flex items-center justify-center text-base mb-1.5 shadow-sm">
-                                    <i class="fa-solid fa-gas-pump"></i>
+                        <!-- 2x2 Highlights Grid -->
+                        <div class="my-auto grid grid-cols-2 gap-2 py-1 overflow-y-auto card-scroll">
+                            <!-- Highlight 1 -->
+                            <div class="p-2.5 rounded-2xl bg-gradient-to-br from-sky-50 to-indigo-50 border border-sky-200/80 flex flex-col items-center text-center">
+                                <div class="w-8 h-8 rounded-xl bg-sky-600 text-white flex items-center justify-center text-sm mb-1 shadow-sm">
+                                    <i class="fa-solid fa-champagne-glasses"></i>
                                 </div>
-                                <span class="text-[9px] font-racing text-sky-700 bg-sky-200/70 px-2 py-0.5 rounded-full mb-1">LAP 1 • 7:00 PM</span>
-                                <h3 class="font-display font-bold text-slate-900 text-sm leading-tight">Pit Stop & Drinks</h3>
-                                <p class="text-[11px] text-slate-600 mt-1 leading-tight">Fuel up with welcome coolers & snacks!</p>
+                                <span class="text-[9px] font-display font-bold text-sky-700 bg-sky-100 px-2 py-0.5 rounded-full mb-0.5">7:00 PM</span>
+                                <h3 class="font-display font-bold text-slate-900 text-xs sm:text-sm leading-tight">Welcome & Snacks</h3>
+                                <p class="text-[10px] text-slate-600 mt-0.5 leading-tight">Refreshing drinks & tasty bites on arrival!</p>
                             </div>
 
-                            <!-- Lap 2 -->
-                            <div class="p-3 rounded-2xl bg-gradient-to-br from-red-50 to-rose-50 border-2 border-red-200/80 flex flex-col items-center text-center">
-                                <div class="w-9 h-9 rounded-xl bg-red-600 text-white flex items-center justify-center text-base mb-1.5 shadow-sm">
-                                    <i class="fa-solid fa-car-side"></i>
+                            <!-- Highlight 2 -->
+                            <div class="p-2.5 rounded-2xl bg-gradient-to-br from-rose-50 to-pink-50 border border-rose-200/80 flex flex-col items-center text-center">
+                                <div class="w-8 h-8 rounded-xl bg-rose-500 text-white flex items-center justify-center text-sm mb-1 shadow-sm">
+                                    <i class="fa-solid fa-face-laugh-beam"></i>
                                 </div>
-                                <span class="text-[9px] font-racing text-red-700 bg-red-200/70 px-2 py-0.5 rounded-full mb-1">LAP 2 • 7:30 PM</span>
-                                <h3 class="font-display font-bold text-slate-900 text-sm leading-tight">Turbo Games</h3>
-                                <p class="text-[11px] text-slate-600 mt-1 leading-tight">Track challenges, car races & prizes!</p>
+                                <span class="text-[9px] font-display font-bold text-rose-700 bg-rose-100 px-2 py-0.5 rounded-full mb-0.5">7:30 PM</span>
+                                <h3 class="font-display font-bold text-slate-900 text-xs sm:text-sm leading-tight">Fun & Games</h3>
+                                <p class="text-[10px] text-slate-600 mt-0.5 leading-tight">Exciting party games & prizes!</p>
                             </div>
 
-                            <!-- Lap 3 -->
-                            <div class="p-3 rounded-2xl bg-gradient-to-br from-amber-50 to-yellow-50 border-2 border-amber-200/80 flex flex-col items-center text-center">
-                                <div class="w-9 h-9 rounded-xl bg-amber-500 text-slate-950 flex items-center justify-center text-base mb-1.5 shadow-sm">
+                            <!-- Highlight 3 -->
+                            <div class="p-2.5 rounded-2xl bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200/80 flex flex-col items-center text-center">
+                                <div class="w-8 h-8 rounded-xl bg-amber-500 text-white flex items-center justify-center text-sm mb-1 shadow-sm">
                                     <i class="fa-solid fa-cake-candles"></i>
                                 </div>
-                                <span class="text-[9px] font-racing text-amber-800 bg-amber-200/80 px-2 py-0.5 rounded-full mb-1">LAP 3 • 8:15 PM</span>
-                                <h3 class="font-display font-bold text-slate-900 text-sm leading-tight">Victory Cake Lap</h3>
-                                <p class="text-[11px] text-slate-600 mt-1 leading-tight">Cheer & sing Happy 5th to Diyaan!</p>
+                                <span class="text-[9px] font-display font-bold text-amber-800 bg-amber-100 px-2 py-0.5 rounded-full mb-0.5">8:15 PM</span>
+                                <h3 class="font-display font-bold text-slate-900 text-xs sm:text-sm leading-tight">Cake Cutting</h3>
+                                <p class="text-[10px] text-slate-600 mt-0.5 leading-tight">Sing Happy 5th Birthday to Diyaan!</p>
                             </div>
 
-                            <!-- Lap 4 -->
-                            <div class="p-3 rounded-2xl bg-gradient-to-br from-slate-100 to-slate-200/70 border-2 border-slate-300/80 flex flex-col items-center text-center">
-                                <div class="w-9 h-9 rounded-xl bg-slate-800 text-amber-400 flex items-center justify-center text-base mb-1.5 shadow-sm">
+                            <!-- Highlight 4 -->
+                            <div class="p-2.5 rounded-2xl bg-gradient-to-br from-purple-50 to-indigo-50 border border-purple-200/80 flex flex-col items-center text-center">
+                                <div class="w-8 h-8 rounded-xl bg-purple-600 text-white flex items-center justify-center text-sm mb-1 shadow-sm">
                                     <i class="fa-solid fa-utensils"></i>
                                 </div>
-                                <span class="text-[9px] font-racing text-slate-800 bg-slate-300 px-2 py-0.5 rounded-full mb-1">LAP 4 • 9:00 PM</span>
-                                <h3 class="font-display font-bold text-slate-900 text-sm leading-tight">Champion's Feast</h3>
-                                <p class="text-[11px] text-slate-600 mt-1 leading-tight">Delicious dinner & pit-crew goodies!</p>
+                                <span class="text-[9px] font-display font-bold text-purple-800 bg-purple-100 px-2 py-0.5 rounded-full mb-0.5">9:00 PM</span>
+                                <h3 class="font-display font-bold text-slate-900 text-xs sm:text-sm leading-tight">Birthday Dinner</h3>
+                                <p class="text-[10px] text-slate-600 mt-0.5 leading-tight">Delicious dinner & treats for all!</p>
+                            </div>
+
+                            <!-- Highlight 5: DJ Party -->
+                            <div class="col-span-2 p-2.5 rounded-2xl bg-gradient-to-r from-fuchsia-50 via-pink-50 to-indigo-50 border border-fuchsia-200/90 flex items-center gap-3 text-left">
+                                <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-fuchsia-600 to-indigo-600 text-white flex items-center justify-center text-base shrink-0 shadow-sm">
+                                    <i class="fa-solid fa-compact-disc fa-spin" style="--fa-animation-duration: 6s;"></i>
+                                </div>
+                                <div class="flex-1 min-w-0">
+                                    <div class="flex items-center justify-between gap-2">
+                                        <h3 class="font-display font-bold text-slate-900 text-xs sm:text-sm leading-tight">DJ Party & Dance Floor</h3>
+                                        <span class="text-[9px] font-display font-bold text-fuchsia-700 bg-fuchsia-100 px-2 py-0.5 rounded-full shrink-0">9:30 PM</span>
+                                    </div>
+                                    <p class="text-[10px] text-slate-600 mt-0.5 leading-tight">Live DJ beats, party lights & non-stop dancing for kids & adults!</p>
+                                </div>
                             </div>
                         </div>
 
                         <!-- Dress Code Tip -->
-                        <div class="bg-slate-900 text-white rounded-xl px-3 py-2 flex items-center gap-2 text-[11px] font-semibold border border-slate-700 shrink-0">
-                            <i class="fa-solid fa-shirt text-amber-400 text-sm"></i>
-                            <span class="leading-tight"><strong class="text-amber-400">Dress Code:</strong> Any Party Wear! Come dressed to celebrate & have fun!</span>
+                        <div class="bg-indigo-950 text-white rounded-xl px-3 py-2 flex items-center gap-2 text-[11px] font-semibold border border-indigo-800 shrink-0">
+                            <i class="fa-solid fa-shirt text-amber-300 text-sm"></i>
+                            <span class="leading-tight"><strong class="text-amber-300">Dress Code:</strong> Any Party Wear! Come dressed to celebrate & have fun!</span>
                         </div>
 
                         <!-- Navigation Footer -->
@@ -503,9 +431,9 @@
                             <button onclick="prevPage()" class="py-2.5 px-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center gap-1.5 transition btn-bounce">
                                 <i class="fa-solid fa-arrow-left"></i> Back
                             </button>
-                            <button onclick="nextPage()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-amber-500 to-red-600 hover:from-amber-400 hover:to-red-500 text-white font-racing text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
-                                <span>FINISH LINE & RSVP</span>
-                                <i class="fa-solid fa-flag-checkered"></i>
+                            <button onclick="nextPage()" class="flex-1 py-2.5 px-4 rounded-xl bg-gradient-to-r from-rose-500 to-purple-600 hover:from-rose-400 hover:to-purple-500 text-white font-display font-bold text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
+                                <span>RSVP & Location</span>
+                                <i class="fa-solid fa-arrow-right"></i>
                             </button>
                         </div>
                     </div>
@@ -513,26 +441,22 @@
             </section>
 
             <!-- =========================================================
-                 PAGE 4: FINISH LINE - RSVP & TRACK MAP
+                 PAGE 4: RSVP & LOCATION MAP
             ========================================================== -->
-            <section id="page-3" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-slate-800 via-red-600 to-amber-500 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.8)]">
+            <section id="page-3" class="page-card page-upcoming rounded-[1.85rem] bg-gradient-to-b from-emerald-400 via-teal-500 to-indigo-600 p-1.5 shadow-[0_20px_50px_-12px_rgba(0,0,0,0.75)]">
                 <div class="w-full h-full rounded-[1.55rem] bg-white flex flex-col justify-between relative overflow-hidden">
                     
-                    <!-- Top Checkered Strip -->
-                    <div class="h-2.5 w-full checkered-strip shrink-0"></div>
-
                     <div class="flex-1 min-h-0 flex flex-col justify-between p-4 sm:p-5 overflow-hidden">
                         <!-- Header -->
-                        <div class="flex items-center justify-between border-b-2 border-dashed border-slate-200 pb-2 shrink-0">
+                        <div class="flex items-center justify-between border-b-2 border-dashed border-slate-200 pb-2.5 shrink-0">
                             <div>
-                                <span class="text-[10px] font-racing uppercase tracking-wider text-emerald-700 bg-emerald-100 px-2.5 py-0.5 rounded-full">
-                                    <i class="fa-solid fa-flag-checkered mr-1"></i> Finish Line
+                                <span class="text-[10px] font-display font-bold uppercase tracking-wider text-emerald-700 bg-emerald-50 px-2.5 py-0.5 rounded-full">
+                                    <i class="fa-solid fa-heart mr-1"></i> Join The Celebration
                                 </span>
-                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">RSVP & Track Map</h2>
+                                <h2 class="font-display text-2xl font-bold text-slate-900 mt-0.5">RSVP & Map</h2>
                             </div>
-                            <button onclick="fireConfetti()" class="px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-racing text-[11px] flex items-center gap-1 transition btn-bounce shadow-sm">
-                                <i class="fa-solid fa-flag-checkered text-red-600"></i>
-                                <span>WAVE FLAG!</span>
+                            <button onclick="fireConfetti()" class="px-2.5 py-1.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-slate-950 font-display font-bold text-[11px] flex items-center gap-1 transition btn-bounce shadow-sm">
+                                <i class="fa-solid fa-sparkles text-rose-600"></i> Celebrate!
                             </button>
                         </div>
 
@@ -542,64 +466,64 @@
                             <!-- Interactive RSVP Form -->
                             <form id="rsvp-form" onsubmit="handleRSVP(event)" class="space-y-2">
                                 <div>
-                                    <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Racer / Family Name *</label>
-                                    <input type="text" id="rsvp-name" required placeholder="e.g., Arjun & Family" class="w-full px-3 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-red-500 focus:bg-white focus:outline-none text-xs sm:text-sm font-bold text-slate-800">
+                                    <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Guest / Family Name *</label>
+                                    <input type="text" id="rsvp-name" required placeholder="e.g., Arjun & Family" class="w-full px-3 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-indigo-500 focus:bg-white focus:outline-none text-xs sm:text-sm font-bold text-slate-800">
                                 </div>
 
                                 <div class="grid grid-cols-2 gap-2">
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Joining the Race?</label>
-                                        <select id="rsvp-status" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-red-500 focus:bg-white focus:outline-none text-xs font-bold text-slate-800">
-                                            <option value="yes">Yes, Ready! 🏎️</option>
+                                        <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Will You Attend?</label>
+                                        <select id="rsvp-status" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-indigo-500 focus:bg-white focus:outline-none text-xs font-bold text-slate-800">
+                                            <option value="yes">Yes, We'll Be There! 🎉</option>
                                             <option value="maybe">Maybe 🤔</option>
-                                            <option value="no">Sending Wishes 🏆</option>
+                                            <option value="no">Sending Wishes 🎂</option>
                                         </select>
                                     </div>
                                     <div>
-                                        <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Pit Crew Size</label>
-                                        <select id="rsvp-guests" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-red-500 focus:bg-white focus:outline-none text-xs font-bold text-slate-800">
-                                            <option value="1">1 Racer</option>
-                                            <option value="2" selected>2 Racers</option>
-                                            <option value="3">3 Racers</option>
-                                            <option value="4">4 Racers</option>
-                                            <option value="5+">5+ Racers</option>
+                                        <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Number of Guests</label>
+                                        <select id="rsvp-guests" class="w-full px-2.5 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-indigo-500 focus:bg-white focus:outline-none text-xs font-bold text-slate-800">
+                                            <option value="1">1 Guest</option>
+                                            <option value="2" selected>2 Guests</option>
+                                            <option value="3">3 Guests</option>
+                                            <option value="4">4 Guests</option>
+                                            <option value="5+">5+ Guests</option>
                                         </select>
                                     </div>
                                 </div>
 
                                 <div>
-                                    <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Pit Crew Note / Birthday Wish</label>
-                                    <input type="text" id="rsvp-wish" placeholder="Happy 5th Birthday Diyaan! Zoom zoom! 🏁" class="w-full px-3 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-red-500 focus:bg-white focus:outline-none text-xs font-semibold text-slate-800">
+                                    <label class="block text-[11px] font-bold text-slate-700 mb-0.5">Birthday Wish for Diyaan</label>
+                                    <input type="text" id="rsvp-wish" placeholder="Happy 5th Birthday Diyaan! Have a wonderful day! 🎈" class="w-full px-3 py-1.5 rounded-xl bg-slate-50 border-2 border-slate-200 focus:border-indigo-500 focus:bg-white focus:outline-none text-xs font-semibold text-slate-800">
                                 </div>
 
-                                <button type="submit" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-red-600 to-rose-600 hover:from-red-500 hover:to-rose-500 text-white font-racing text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
+                                <button type="submit" id="rsvp-submit-btn" class="w-full py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 to-purple-600 hover:from-indigo-500 hover:to-purple-500 text-white font-display font-bold text-xs sm:text-sm tracking-wide shadow-md flex items-center justify-center gap-2 transition btn-bounce">
                                     <i class="fa-solid fa-paper-plane"></i>
-                                    <span>CONFIRM PIT CREW RSVP</span>
+                                    <span>Send RSVP</span>
                                 </button>
                             </form>
 
                             <!-- RSVP Confirmation Banner -->
                             <div id="rsvp-confirmation" class="hidden p-3.5 rounded-2xl bg-emerald-50 border-2 border-emerald-400 text-center space-y-1">
                                 <div class="w-9 h-9 rounded-full bg-emerald-600 text-white flex items-center justify-center mx-auto text-base shadow">
-                                    <i class="fa-solid fa-trophy"></i>
+                                    <i class="fa-solid fa-check"></i>
                                 </div>
-                                <h3 class="font-display font-bold text-base text-emerald-950">You're on the Starting Grid!</h3>
+                                <h3 class="font-display font-bold text-base text-emerald-950">Thank You for Your RSVP!</h3>
                                 <p id="rsvp-summary-text" class="text-[11px] font-bold text-emerald-800"></p>
-                                <button onclick="resetRSVP()" class="text-[11px] font-bold text-red-600 underline">Edit RSVP</button>
+                                <button onclick="resetRSVP()" class="text-[11px] font-bold text-indigo-600 underline">Edit Response</button>
                             </div>
 
-                            <!-- Google Maps Track Directions Card -->
-                            <div class="p-2.5 rounded-2xl bg-slate-900 text-white border border-slate-700 flex items-center justify-between gap-2 shadow-sm">
+                            <!-- Google Maps Directions Card -->
+                            <div class="p-2.5 rounded-2xl bg-indigo-950 text-white border border-indigo-800 flex items-center justify-between gap-2 shadow-sm">
                                 <div class="flex items-center gap-2 overflow-hidden">
-                                    <div class="w-8 h-8 rounded-xl bg-red-600 text-white flex items-center justify-center shrink-0 text-xs">
+                                    <div class="w-8 h-8 rounded-xl bg-rose-500 text-white flex items-center justify-center shrink-0 text-xs">
                                         <i class="fa-solid fa-map-location-dot"></i>
                                     </div>
                                     <div class="truncate">
-                                        <p class="text-[11px] font-bold text-amber-400 truncate" id="map-venue-label">Abis Nivas, Kudlu, Kasaragod</p>
-                                        <p class="text-[10px] text-slate-300 font-semibold truncate">Navigate to Race Track</p>
+                                        <p class="text-[11px] font-bold text-amber-300 truncate" id="map-venue-label">Abis Nivas, Kudlu, Kasaragod</p>
+                                        <p class="text-[10px] text-indigo-200 font-semibold truncate">Open Venue in Google Maps</p>
                                     </div>
                                 </div>
-                                <a id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Abis+Nivas,+Kudlu,+Kasaragod" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 text-[11px] font-racing shrink-0 shadow-sm transition btn-bounce">
+                                <a id="maps-link" href="https://www.google.com/maps/search/?api=1&query=Abis+Nivas,+Kudlu,+Kasaragod" target="_blank" rel="noopener noreferrer" class="px-2.5 py-1.5 rounded-xl bg-amber-300 hover:bg-amber-200 text-slate-950 text-[11px] font-display font-bold shrink-0 shadow-sm transition btn-bounce">
                                     MAP <i class="fa-solid fa-arrow-up-right-from-square ml-0.5 text-[9px]"></i>
                                 </a>
                             </div>
@@ -610,11 +534,11 @@
                             <button onclick="prevPage()" class="py-2 px-3 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-800 font-bold text-xs flex items-center gap-1 transition btn-bounce">
                                 <i class="fa-solid fa-arrow-left"></i> Back
                             </button>
-                            <button onclick="fireConfetti()" class="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-500 hover:from-amber-300 hover:to-yellow-400 text-slate-950 font-racing text-[11px] sm:text-xs shadow-md flex items-center justify-center gap-1.5 transition btn-bounce">
-                                <i class="fa-solid fa-flag-checkered text-red-600"></i>
-                                <span>WAVE CHECKERED FLAG!</span>
+                            <button onclick="fireConfetti()" class="flex-1 py-2 px-3 rounded-xl bg-gradient-to-r from-amber-300 to-amber-400 hover:from-amber-200 hover:to-amber-300 text-slate-950 font-display font-bold text-[11px] sm:text-xs shadow-md flex items-center justify-center gap-1.5 transition btn-bounce">
+                                <i class="fa-solid fa-wand-magic-sparkles text-rose-600"></i>
+                                <span>Celebrate with Confetti!</span>
                             </button>
-                            <button onclick="goToPage(0)" title="Restart Lap 1" class="py-2 px-2.5 rounded-xl bg-slate-900 hover:bg-slate-800 text-amber-400 font-bold text-xs transition btn-bounce">
+                            <button onclick="goToPage(0)" title="Back to Cover" class="py-2 px-2.5 rounded-xl bg-indigo-950 hover:bg-indigo-900 text-amber-300 font-bold text-xs transition btn-bounce">
                                 <i class="fa-solid fa-rotate-left"></i>
                             </button>
                         </div>
@@ -626,8 +550,8 @@
 
         <!-- Bottom Page Swipe / Keyboard Hint -->
         <footer class="mt-2 text-center shrink-0 z-20">
-            <p class="text-[11px] text-slate-300/85 font-semibold">
-                Lap <span id="page-num-text" class="font-racing text-amber-400">1</span> of 4 • Swipe or use arrow keys to race
+            <p class="text-[11px] text-indigo-200/85 font-semibold">
+                Page <span id="page-num-text" class="font-display font-bold text-amber-300">1</span> of 4 • Swipe or use arrow keys to turn pages
             </p>
         </footer>
 
@@ -637,13 +561,13 @@
          CUSTOMIZE DETAILS MODAL (Triggered by Gear Icon)
     ========================================================== -->
     <div id="edit-modal" class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4">
-        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border-2 border-red-200 transform transition-all">
+        <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border-2 border-indigo-100 transform transition-all">
             <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
                 <div class="flex items-center gap-2">
-                    <div class="w-9 h-9 rounded-xl bg-red-100 text-red-600 flex items-center justify-center">
-                        <i class="fa-solid fa-wrench"></i>
+                    <div class="w-9 h-9 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center">
+                        <i class="fa-solid fa-sliders"></i>
                     </div>
-                    <h3 class="font-display text-xl font-bold text-slate-900">Pit Crew Settings</h3>
+                    <h3 class="font-display text-xl font-bold text-slate-900">Edit Party Details</h3>
                 </div>
                 <button onclick="closeEditModal()" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-600 flex items-center justify-center">
                     <i class="fa-solid fa-xmark"></i>
@@ -652,12 +576,12 @@
 
             <form onsubmit="saveDetails(event)" class="space-y-3">
                 <div>
-                    <label class="block text-xs font-bold text-slate-600 mb-1">Birthday Racer's Name</label>
+                    <label class="block text-xs font-bold text-slate-600 mb-1">Birthday Child's Name</label>
                     <input type="text" id="edit-name" value="Diyaan" required class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-bold text-slate-800">
                 </div>
                 <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div>
-                        <label class="block text-xs font-bold text-slate-600 mb-1">Race Date (Display)</label>
+                        <label class="block text-xs font-bold text-slate-600 mb-1">Party Date (Display)</label>
                         <input type="text" id="edit-date" value="Saturday, 13th Feb 2027" required class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-800">
                     </div>
                     <div>
@@ -666,7 +590,7 @@
                     </div>
                 </div>
                 <div>
-                    <label class="block text-xs font-bold text-slate-600 mb-1">Race Time</label>
+                    <label class="block text-xs font-bold text-slate-600 mb-1">Party Time</label>
                     <input type="text" id="edit-time" value="7:00 PM Onwards" required class="w-full px-3.5 py-2 rounded-xl bg-slate-50 border border-slate-200 text-sm font-semibold text-slate-800">
                 </div>
                 <div>
@@ -680,20 +604,310 @@
 
                 <div class="flex items-center justify-end gap-2 pt-3">
                     <button type="button" onclick="closeEditModal()" class="px-4 py-2.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold text-xs">Cancel</button>
-                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-racing text-xs tracking-wide shadow-md">SAVE CHANGES</button>
+                    <button type="submit" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-display font-bold text-xs tracking-wide shadow-md">Save Changes</button>
                 </div>
             </form>
+
+            <!-- Host-Only Google Sheets Export Section -->
+            <div class="mt-4 pt-4 border-t border-slate-100 space-y-2.5">
+                <div class="flex items-center justify-between">
+                    <span class="text-xs font-display font-bold text-slate-800 flex items-center gap-1.5">
+                        <i class="fa-solid fa-table text-emerald-600"></i> Google Sheet (<span id="host-rsvp-count">0</span> RSVPs)
+                    </span>
+                    <span class="text-[10px] font-bold text-indigo-600 bg-indigo-50 px-2 py-0.5 rounded-full">diyaanphotography1@gmail.com</span>
+                </div>
+
+                <!-- Saved Google Sheet Link -->
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 mb-1">Your Google Sheet Link (Saved for diyaanphotography1@gmail.com)</label>
+                    <div class="flex gap-1.5">
+                        <input type="url" id="host-sheet-url" placeholder="https://docs.google.com/spreadsheets/d/..." class="flex-1 px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-800">
+                        <button type="button" onclick="saveHostSheetSettings()" class="px-3 py-1.5 rounded-xl bg-slate-800 hover:bg-slate-700 text-white font-bold text-[11px] transition btn-bounce">Save</button>
+                    </div>
+                </div>
+
+                <!-- Optional Google Apps Script Webhook for Live Auto-Sync -->
+                <div>
+                    <label class="block text-[10px] font-bold text-slate-500 mb-1">Optional Auto-Sync Webhook URL (Apps Script)</label>
+                    <div class="flex gap-1.5">
+                        <input type="url" id="host-webhook-url" placeholder="https://script.google.com/macros/s/.../exec" class="flex-1 px-2.5 py-1.5 rounded-xl bg-slate-50 border border-slate-200 text-xs font-semibold text-slate-800">
+                        <button type="button" onclick="testGoogleSheetWebhook()" class="px-2.5 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-300 text-slate-950 font-bold text-[11px] shrink-0 transition btn-bounce">Test</button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-2 gap-2 pt-0.5">
+                    <button type="button" onclick="openGoogleSheetForAccount()" class="py-2 px-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-display font-bold text-[11px] tracking-wide shadow-sm flex items-center justify-center gap-1.5 transition btn-bounce">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        <span>Open Google Sheet</span>
+                    </button>
+                    <button type="button" onclick="exportToGoogleSheets()" class="py-2 px-3 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-display font-bold text-[11px] tracking-wide shadow-sm flex items-center justify-center gap-1.5 transition btn-bounce">
+                        <i class="fa-solid fa-file-csv"></i>
+                        <span>Export CSV</span>
+                    </button>
+                </div>
+                <p class="text-[10px] text-slate-500 leading-snug">
+                    Opens Google Sheets under <strong>diyaanphotography1@gmail.com</strong>. Paste your Sheet link above to reopen it anytime, or add a Google Apps Script URL to auto-send every RSVP row live.
+                </p>
+            </div>
         </div>
     </div>
 
     <!-- Custom Toast Notification -->
-    <div id="toast-msg" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-slate-900/95 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow-xl border border-amber-400/40 opacity-0 pointer-events-none transition-opacity duration-300 z-50 flex items-center gap-2">
-        <i class="fa-solid fa-flag-checkered text-amber-400"></i>
-        <span id="toast-text">Race Details Updated!</span>
+    <div id="toast-msg" class="fixed bottom-5 left-1/2 -translate-x-1/2 bg-indigo-950/95 text-white px-5 py-2.5 rounded-full text-xs font-bold shadow-xl border border-amber-300/40 opacity-0 pointer-events-none transition-opacity duration-300 z-50 flex items-center gap-2">
+        <i class="fa-solid fa-sparkles text-amber-300"></i>
+        <span id="toast-text">Details Updated!</span>
     </div>
 
     <!-- Dedicated Overlay Canvas for Zero-Error Confetti Effects -->
     <canvas id="confetti-canvas" class="fixed inset-0 w-full h-full pointer-events-none z-50"></canvas>
+
+    <!-- =========================================================
+         FIREBASE CLOUD STORAGE FOR LIVE RSVPs
+    ========================================================== -->
+    <script type="module">
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-app.js";
+        import { getAuth, signInAnonymously, signInWithCustomToken, onAuthStateChanged } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-auth.js";
+        import { getFirestore, collection, doc, setDoc, addDoc, onSnapshot, serverTimestamp } from "https://www.gstatic.com/firebasejs/11.6.1/firebase-firestore.js";
+
+        const appId = typeof __app_id !== 'undefined' ? __app_id : 'diyaan-5th-birthday';
+        const HOST_EMAIL = 'diyaanphotography1@gmail.com';
+        let db = null;
+        let auth = null;
+        let currentUser = null;
+        let rsvpRecords = [];
+        let hostSheetUrl = '';
+        let hostWebhookUrl = '';
+
+        async function initCloudRSVP() {
+            try {
+                if (typeof __firebase_config === 'undefined') {
+                    console.warn('Cloud configuration unavailable.');
+                    return;
+                }
+                const firebaseConfig = JSON.parse(__firebase_config);
+                const app = initializeApp(firebaseConfig);
+                auth = getAuth(app);
+                db = getFirestore(app);
+
+                // Authenticate first before any Firestore operations
+                if (typeof __initial_auth_token !== 'undefined' && __initial_auth_token) {
+                    await signInWithCustomToken(auth, __initial_auth_token);
+                } else {
+                    await signInAnonymously(auth);
+                }
+
+                onAuthStateChanged(auth, (user) => {
+                    currentUser = user;
+                    if (user) {
+                        subscribeToRSVPs();
+                        subscribeToHostConfig();
+                    }
+                });
+            } catch (err) {
+                console.error('Error initializing cloud RSVP:', err);
+            }
+        }
+
+        function subscribeToHostConfig() {
+            if (!db || !currentUser) return;
+            const configDoc = doc(db, 'artifacts', appId, 'public', 'data', 'host_config', 'sheet_settings');
+            onSnapshot(configDoc, (snap) => {
+                if (snap.exists()) {
+                    const data = snap.data();
+                    hostSheetUrl = data.sheetUrl || '';
+                    hostWebhookUrl = data.webhookUrl || '';
+                    const sheetInput = document.getElementById('host-sheet-url');
+                    const webhookInput = document.getElementById('host-webhook-url');
+                    if (sheetInput && document.activeElement !== sheetInput) sheetInput.value = hostSheetUrl;
+                    if (webhookInput && document.activeElement !== webhookInput) webhookInput.value = hostWebhookUrl;
+                }
+            }, (error) => {
+                console.error('Error loading host sheet config:', error);
+            });
+        }
+
+        window.saveHostSheetSettings = async function() {
+            const sheetInput = document.getElementById('host-sheet-url');
+            const webhookInput = document.getElementById('host-webhook-url');
+            const newSheetUrl = sheetInput ? sheetInput.value.trim() : '';
+            const newWebhookUrl = webhookInput ? webhookInput.value.trim() : '';
+
+            hostSheetUrl = newSheetUrl;
+            hostWebhookUrl = newWebhookUrl;
+
+            if (db && currentUser) {
+                try {
+                    const configDoc = doc(db, 'artifacts', appId, 'public', 'data', 'host_config', 'sheet_settings');
+                    await setDoc(configDoc, {
+                        hostEmail: HOST_EMAIL,
+                        sheetUrl: newSheetUrl,
+                        webhookUrl: newWebhookUrl,
+                        updatedAtMs: Date.now()
+                    }, { merge: true });
+                    showToast(`Linked to ${HOST_EMAIL}!`);
+                } catch (err) {
+                    console.error('Failed to save host sheet settings:', err);
+                    showToast('Could not save settings.');
+                }
+            }
+        };
+
+        window.openGoogleSheetForAccount = function() {
+            if (hostSheetUrl) {
+                window.open(hostSheetUrl, '_blank', 'noopener,noreferrer');
+                return;
+            }
+            // Opens Google Sheets creation signed into diyaanphotography1@gmail.com
+            const targetUrl = `https://accounts.google.com/AccountChooser?Email=${encodeURIComponent(HOST_EMAIL)}&continue=${encodeURIComponent('https://docs.google.com/spreadsheets/create')}`;
+            window.open(targetUrl, '_blank', 'noopener,noreferrer');
+            showToast(`Opening Google Sheets for ${HOST_EMAIL}...`);
+        };
+
+        function subscribeToRSVPs() {
+            if (!db || !currentUser) return;
+            const rsvpCol = collection(db, 'artifacts', appId, 'public', 'data', 'rsvps');
+
+            onSnapshot(rsvpCol, (snapshot) => {
+                const items = [];
+                snapshot.forEach((docSnap) => {
+                    items.push({ id: docSnap.id, ...docSnap.data() });
+                });
+                // Sort in memory by createdAtMs descending
+                items.sort((a, b) => (b.createdAtMs || 0) - (a.createdAtMs || 0));
+                rsvpRecords = items;
+                const hostCountEl = document.getElementById('host-rsvp-count');
+                if (hostCountEl) hostCountEl.textContent = rsvpRecords.length;
+            }, (error) => {
+                console.error('Error listening to RSVPs:', error);
+            });
+        }
+
+        // Export live RSVPs as CSV and open Google Sheets under diyaanphotography1@gmail.com
+        window.exportToGoogleSheets = function() {
+            const statusTextMap = {
+                yes: 'Attending',
+                maybe: 'Maybe',
+                no: 'Wishes Only'
+            };
+            const headers = ['Guest / Family Name', 'Attendance Status', 'Number of Guests', 'Birthday Wish', 'Submitted At'];
+            const rows = rsvpRecords.map((r) => {
+                const dateStr = r.createdAtMs ? new Date(r.createdAtMs).toLocaleString() : '';
+                return [
+                    r.name || '',
+                    statusTextMap[r.status] || r.status || '',
+                    r.status === 'no' ? '0' : (r.guests || ''),
+                    r.wish || '',
+                    dateStr
+                ].map(val => `"${String(val).replace(/"/g, '""')}"`).join(',');
+            });
+
+            const csvContent = [headers.join(','), ...rows].join('\n');
+            const blob = new Blob([csvContent], { type: 'text/csv;charset=utf-8;' });
+            const url = URL.createObjectURL(blob);
+            const link = document.createElement('a');
+            link.href = url;
+            link.download = 'Diyaan_5th_Birthday_RSVPs.csv';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+            URL.revokeObjectURL(url);
+
+            window.openGoogleSheetForAccount();
+            showToast(`CSV downloaded! Import into ${HOST_EMAIL} Sheet.`);
+        };
+
+        // Reliable hidden-form POST to Google Apps Script (bypasses fetch/CORS/sandbox blocks)
+        function sendPayloadToAppsScript(webhookUrl, fields) {
+            if (!webhookUrl) return;
+            let iframe = document.getElementById('gsheet-hidden-iframe');
+            if (!iframe) {
+                iframe = document.createElement('iframe');
+                iframe.id = 'gsheet-hidden-iframe';
+                iframe.name = 'gsheet-hidden-iframe';
+                iframe.style.display = 'none';
+                document.body.appendChild(iframe);
+            }
+            const form = document.createElement('form');
+            form.method = 'POST';
+            form.action = webhookUrl;
+            form.target = 'gsheet-hidden-iframe';
+            form.style.display = 'none';
+
+            Object.entries(fields).forEach(([key, val]) => {
+                const input = document.createElement('input');
+                input.type = 'hidden';
+                input.name = key;
+                input.value = String(val ?? '');
+                form.appendChild(input);
+            });
+
+            document.body.appendChild(form);
+            form.submit();
+            setTimeout(() => {
+                if (form.parentNode) form.parentNode.removeChild(form);
+            }, 3000);
+        }
+
+        window.testGoogleSheetWebhook = function() {
+            const webhookInput = document.getElementById('host-webhook-url');
+            const activeWebhook = (webhookInput && webhookInput.value.trim()) || hostWebhookUrl;
+            if (!activeWebhook) {
+                showToast('Paste your /exec Web App URL first!');
+                return;
+            }
+            if (!activeWebhook.includes('/exec')) {
+                showToast('URL must end with /exec (not /dev or /edit)');
+                return;
+            }
+            sendPayloadToAppsScript(activeWebhook, {
+                name: 'Test Connection (Diyaan Party)',
+                status: 'yes',
+                guests: '1',
+                wish: 'Webhook connected successfully!',
+                submittedAt: new Date().toLocaleString()
+            });
+            showToast('Test row sent! Check your Google Sheet now.');
+        };
+
+        // Expose cloud save function to global window scope for handleRSVP
+        window.saveRSVPToCloud = async function({ name, status, guests, wish }) {
+            const webhookInput = document.getElementById('host-webhook-url');
+            const activeWebhook = (webhookInput && webhookInput.value.trim()) || hostWebhookUrl;
+
+            // Send directly to Google Sheet via Apps Script Webhook if configured
+            if (activeWebhook) {
+                sendPayloadToAppsScript(activeWebhook, {
+                    name: name || '',
+                    status: status || '',
+                    guests: status === 'no' ? '0' : (guests || '1'),
+                    wish: wish || '',
+                    submittedAt: new Date().toLocaleString()
+                });
+            }
+
+            if (!db || !currentUser) return Boolean(activeWebhook);
+            try {
+                const rsvpCol = collection(db, 'artifacts', appId, 'public', 'data', 'rsvps');
+                const payload = {
+                    name,
+                    status,
+                    guests,
+                    wish,
+                    hostEmail: HOST_EMAIL,
+                    userId: currentUser.uid,
+                    createdAtMs: Date.now(),
+                    createdAt: serverTimestamp()
+                };
+                await addDoc(rsvpCol, payload);
+                return true;
+            } catch (err) {
+                console.error('Failed to save RSVP:', err);
+                return false;
+            }
+        };
+
+        initCloudRSVP();
+    </script>
 
     <!-- =========================================================
          INTERACTIVE JAVASCRIPT LOGIC
@@ -705,7 +919,7 @@
         // Default Countdown: Saturday, February 13, 2027 at 7:00 PM
         let targetDate = new Date('2027-02-13T19:00:00').getTime();
 
-        // Self-Contained Confetti Engine (Avoids external getBoundingClientRect conflicts)
+        // Self-Contained Confetti Engine
         const confettiCanvas = document.getElementById('confetti-canvas');
         const confettiCtx = confettiCanvas ? confettiCanvas.getContext('2d') : null;
         let confettiParticles = [];
@@ -718,7 +932,7 @@
         }
         window.addEventListener('resize', resizeConfettiCanvas);
 
-        function spawnConfettiBurst({ count = 60, originX = 0.5, originY = 0.6, spread = 70, colors = ['#EF4444', '#FACC15', '#0EA5E9', '#FFFFFF', '#0F172A'] } = {}) {
+        function spawnConfettiBurst({ count = 60, originX = 0.5, originY = 0.6, spread = 70, colors = ['#F43F5E', '#FBBF24', '#38BDF8', '#A855F7', '#34D399'] } = {}) {
             if (!confettiCanvas || !confettiCtx) return;
             if (!confettiCanvas.width || !confettiCanvas.height) resizeConfettiCanvas();
 
@@ -741,7 +955,7 @@
                     gravity: 0.28 + Math.random() * 0.12,
                     drag: 0.985,
                     alpha: 1,
-                    isCircle: Math.random() > 0.7
+                    isCircle: Math.random() > 0.6
                 });
             }
 
@@ -797,7 +1011,6 @@
             resizeConfettiCanvas();
             updatePageClasses();
             startCountdown();
-            // Gentle checkered-flag confetti burst on arrival
             setTimeout(() => {
                 spawnConfettiBurst({
                     count: 50,
@@ -839,14 +1052,14 @@
                 if (i === currentPage) {
                     pageEl.classList.add('page-active');
                     dotEl.classList.remove('bg-white/35', 'w-2', 'h-2');
-                    dotEl.classList.add('bg-red-500', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-amber-300');
+                    dotEl.classList.add('bg-amber-400', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-white/50');
                 } else if (i < currentPage) {
                     pageEl.classList.add('page-flipped-left');
-                    dotEl.classList.remove('bg-red-500', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-amber-300');
+                    dotEl.classList.remove('bg-amber-400', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-white/50');
                     dotEl.classList.add('bg-white/35', 'w-2', 'h-2');
                 } else {
                     pageEl.classList.add('page-upcoming');
-                    dotEl.classList.remove('bg-red-500', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-amber-300');
+                    dotEl.classList.remove('bg-amber-400', 'w-2.5', 'h-2.5', 'scale-125', 'ring-2', 'ring-white/50');
                     dotEl.classList.add('bg-white/35', 'w-2', 'h-2');
                 }
             }
@@ -883,15 +1096,15 @@
             if (e.key === 'ArrowLeft') prevPage();
         });
 
-        // Racing Colors Confetti Burst
+        // Festive Confetti Burst
         function fireConfetti() {
-            const racingColors = ['#EF4444', '#FACC15', '#0EA5E9', '#FFFFFF', '#0F172A'];
+            const festiveColors = ['#F43F5E', '#FBBF24', '#38BDF8', '#A855F7', '#34D399'];
             spawnConfettiBurst({
                 count: 75,
                 originX: 0.5,
                 originY: 0.6,
                 spread: 85,
-                colors: racingColors
+                colors: festiveColors
             });
             setTimeout(() => {
                 spawnConfettiBurst({
@@ -899,14 +1112,14 @@
                     originX: 0.15,
                     originY: 0.65,
                     spread: 65,
-                    colors: racingColors
+                    colors: festiveColors
                 });
                 spawnConfettiBurst({
                     count: 40,
                     originX: 0.85,
                     originY: 0.65,
                     spread: 65,
-                    colors: racingColors
+                    colors: festiveColors
                 });
             }, 180);
         }
@@ -940,16 +1153,32 @@
         }
 
         // RSVP Submission Handler
-        function handleRSVP(e) {
+        async function handleRSVP(e) {
             e.preventDefault();
             const name = document.getElementById('rsvp-name').value.trim();
             const status = document.getElementById('rsvp-status').value;
             const guests = document.getElementById('rsvp-guests').value;
+            const wish = document.getElementById('rsvp-wish').value.trim();
+            const submitBtn = document.getElementById('rsvp-submit-btn');
+
+            if (submitBtn) {
+                submitBtn.disabled = true;
+                submitBtn.innerHTML = `<i class="fa-solid fa-spinner fa-spin"></i><span>Saving RSVP...</span>`;
+            }
+
+            if (typeof window.saveRSVPToCloud === 'function') {
+                await window.saveRSVPToCloud({ name, status, guests, wish });
+            }
+
+            if (submitBtn) {
+                submitBtn.disabled = false;
+                submitBtn.innerHTML = `<i class="fa-solid fa-paper-plane"></i><span>Send RSVP</span>`;
+            }
 
             const statusLabels = {
-                yes: `Vroom! ${name} (${guests} ${guests === '1' ? 'Racer' : 'Racers'}) is locked in for Diyaan's 5th Grand Prix!`,
-                maybe: `Got it, ${name}! Pit lane spot reserved tentatively for ${guests} racers.`,
-                no: `Thanks for the birthday wishes, ${name}! We'll miss you at the track!`
+                yes: `Wonderful! ${name} (${guests} ${guests === '1' ? 'Guest' : 'Guests'}) is confirmed for Diyaan's 5th Birthday!`,
+                maybe: `Got it, ${name}! We've tentatively saved a spot for ${guests} guests.`,
+                no: `Thank you for the warm birthday wishes, ${name}! We'll miss you!`
             };
 
             document.getElementById('rsvp-summary-text').textContent = statusLabels[status];
@@ -957,7 +1186,7 @@
             document.getElementById('rsvp-confirmation').classList.remove('hidden');
 
             fireConfetti();
-            showToast('Pit Crew RSVP Confirmed!');
+            showToast('RSVP Saved to Guest List!');
         }
 
         function resetRSVP() {
@@ -988,8 +1217,7 @@
             const newAddress = document.getElementById('edit-address').value.trim();
 
             if (newName) {
-                document.getElementById('display-child-name').textContent = newName;
-                document.getElementById('display-child-upper').textContent = `${newName.toUpperCase()}'S`;
+                document.getElementById('display-child-name').textContent = `${newName}'s`;
             }
             if (newDate) document.getElementById('display-date').textContent = newDate;
             if (newTime) document.getElementById('display-time').textContent = newTime;
@@ -1007,7 +1235,7 @@
             }
 
             closeEditModal();
-            showToast('Race details updated!');
+            showToast('Party details updated!');
         }
 
         // Custom Toast Helper
